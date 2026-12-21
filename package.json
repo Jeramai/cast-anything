@@ -2,6 +2,7 @@
   "name": "cast-anything",
   "version": "1.0.0",
   "main": "index.ts",
+  "packageManager": "bun@1.5.0",
   "dependencies": {
     "@dr.pogodin/react-native-fs": "^2.38.2",
     "@dr.pogodin/react-native-static-server": "^0.26.2",
