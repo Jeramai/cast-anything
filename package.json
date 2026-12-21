@@ -2,6 +2,7 @@
   "name": "cast-anything",
   "version": "1.0.0",
   "main": "index.ts",
+  "packageManager": "bun@1.5.0",
   "dependencies": {
     "@dr.pogodin/react-native-fs": "^2.38.2",
     "@dr.pogodin/react-native-static-server": "^0.26.2",
@@ -42,11 +43,11 @@
     "build:android:store": "bash scripts/build-android-store.sh",
     "submit:android": "bash scripts/submit-android.sh",
     "icons": "bun scripts/gen-icons.mjs",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "bun check",
     "test": "bun test",
     "test:watch": "bun test --watch",
     "test:coverage": "bun test --coverage",
-    "test:types": "tsc -p tsconfig.test.json"
+    "test:types": "bun check -p tsconfig.test.json"
   },
   "private": true,
   "expo": {
